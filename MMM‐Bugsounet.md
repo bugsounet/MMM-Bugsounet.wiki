@@ -1,4 +1,6 @@
-MMM-Bugsounet is an embedded application.
+# What MMM-Bugsounet can do, what's this ?
+
+## MMM-Bugsounet is an embedded application.
 
 This application is available directly through your browser.
 
@@ -12,9 +14,13 @@ It can be used locally or remotely over the internet.
 * Allows you to turn off or turn on your screen
 * ...
 
-MMM-Bugsounet will always control all plugins, to work in harmony (EXT).
+## MMM-Bugsounet will always control all plugins, to work in harmony (EXT).
 
-MMM-Bugsounet is required for plugins to work.
+MMM-Bugsounet have a lot of embedded modules
+
+## MMM-Bugsounet is required for plugins to work.
+
+You can't using any plugins without main `MMM-Bugsounet` module
 
 # Screenshots of the website
 
@@ -168,6 +174,9 @@ Note: This feature is only for testing and developing.
 ## /restart
 
 # Update
+
+`MMM-Bugsounet` is able to update main core and update all installed plugins
+
 ```
 cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run update

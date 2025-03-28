@@ -1,19 +1,19 @@
-# EXT-PrixCarburants (French user only)
+**(French user only)**
 
 Ce module permet d'afficher les prix des carburants des stations selon votre code postal
 
-## Screenshot
+# Screenshot
 
 ![screenshot](/bugsounet/MMM-Bugsounet/blob/dev//EXTs/EXT-PrixCarburants/screenshot.png)
 
-## Installation
+# Installation
 
 ```sh
 cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run setup:EXT-PrixCarburants
 ```
 
-## Configuration
+# Configuration
 
 ```js
 {
@@ -72,11 +72,11 @@ Type de `Carburants`
 * 5: E10
 * 6: SP98
 
-## Sources
+# Sources
 
 * Ce module reprend plus ou moins le meme principe que le plugin [prixcarburants](https://github.com/floman321/prixcarburants) pour jeedom
 * Ce module utilise la base de donnée [nationale du prix carburants](https://www.prix-carburants.gouv.fr/)
 
-## Notes
+# Notes
 
 * Afin de ne pas perturber le chargement des autres modules, ce module va mettre environ 30 secondes environ pour s'afficher lors du premier démarrage (démarrage différé via startDelay)

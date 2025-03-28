@@ -200,9 +200,3 @@ Note sur `showEthClientRate`:
 
 * Ultra: api v11.1 (Freebox OS v4.8)
 * Révolution: api v10.2 (Freebox OS v4.7)
-
-## Donation
-
-Si vous aimez ce module, un petit café est bien sympatique :)
-
-[Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TTHRH94Y4KL36&source=url)

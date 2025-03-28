@@ -4,7 +4,7 @@ This plugin play wanted media on `MagicMirror²` with `VLC`
 
 This plugin is an Extented plugins for:
 * `EXT-RadioPlayer`
-*`EXT-FreeboxTV`
+* `EXT-FreeboxTV`
 
 # Installation
 

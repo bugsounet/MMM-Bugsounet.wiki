@@ -1,10 +1,8 @@
-# EXT-NetatmoThermostat
-
 ![logo](/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-NetatmoThermostat/resources/netatmo-logo.png)
 
 This module display your Netatmo Thermostat informations on MirrorMirror²
 
-## Screenshoot
+# Screenshoot
 
 * Cooling:
 
@@ -14,16 +12,16 @@ This module display your Netatmo Thermostat informations on MirrorMirror²
 
 ![screenshot](/bugsounet/MMM-Bugsounet/blob/dev//EXTs/EXT-NetatmoThermostat/resources/A_Screenshot_1.png)
 
-## Install
+# Install
 
 ```sh
 cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run setup:EXT-NetatmoThermostat
 ```
 
-## Pre-install
+# Pre-install
 
-### Link your module with netatmo api
+## Link your module with netatmo api
 
 * Navigate to [Netatmo Connect](https://dev.netatmo.com/) website
 * You have to use your personal identifier
@@ -34,15 +32,15 @@ npm run setup:EXT-NetatmoThermostat
 * Accept Netatmo link with your app
 * Note your `Refresh Token`
 
-### Create your own configuration
+## Create your own configuration
 
 * replace all value by yours
 * `home_id` will be null at this time
 * don't worry, we find it in post-install step !
 
-## Configuration Sample
+# Configuration Sample
 
-### Simple Sample
+## Simple Sample
 
 ```js
 {
@@ -60,7 +58,7 @@ npm run setup:EXT-NetatmoThermostat
 },
 ```
 
-### Personalized Sample
+## Personalized Sample
 
 This Configuration is the same like the Simple Configuration.
 
@@ -94,7 +92,7 @@ If you want to tune it, you can change only the desired value
 },
 ```
 
-### Configuration Structure
+## Configuration Structure
 
 * Field in `root`
 

@@ -158,7 +158,7 @@ Note: This feature is only for testing and developing.
 # EXT-TelegramBot Commands
 
 ## /sysinfo
- - description: show system informations of your system
+ - description: Show system informations of your system
  - arguments: none | show | hide
  - exemples:
 ```
@@ -168,10 +168,43 @@ Note: This feature is only for testing and developing.
 ```
 
 ## /stop
+ - description: Stop all running plugins
+ - arguments: none
+ - exemple:
+```
+/stop
+```
+
 ## /reboot
+ - description: Restart your system
+ - arguments: none
+ - exemple:
+```
+/reboot
+```
+
 ## /shutdown
+ - description: Shutdown your system
+ - arguments: none
+ - exemple:
+```
+/shutdown
+```
+
 ## /close
+ - description: Turn off MagicMirror²
+ - arguments: none
+ - exemple:
+```
+/close
+```
 ## /restart
+ - description: Restart MagicMirror²
+ - arguments: none
+ - exemple:
+```
+/restart
+```
 
 # Update
 
@@ -181,3 +214,5 @@ Note: This feature is only for testing and developing.
 cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run update
 ```
+
+# 

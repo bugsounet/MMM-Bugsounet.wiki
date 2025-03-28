@@ -1,4 +1,4 @@
-# EXT-MeteoFrance
+# EXT-MeteoFrance (French user only)
 
 ![logo](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-MeteoFrance/resources/logo.png?raw=true)
 

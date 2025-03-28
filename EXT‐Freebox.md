@@ -1,4 +1,4 @@
-# EXT-Freebox (French user only)
+**(French user only)**
 
 EXT-Freebox permet d'afficher, sur votre Mirroir, divers informations de votre [Freebox](https://www.free.fr/freebox/) en temps réél.
 
@@ -10,11 +10,11 @@ EXT-Freebox permet d'afficher, sur votre Mirroir, divers informations de votre [
 * Ping de votre mirroir vers google.fr (ou autre)
 * Type de connexion utilisé par les appareils. (ethernet, wifi, machine virtuelle)
 
-## Screenshot
+# Screenshot
 
 ![screenshot](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/screenshot.png)
 
-## Installation
+# Installation
 
 * Exécuter l'installation du module depuis le dossier MMM-Bugsounet:
 
@@ -50,11 +50,11 @@ Merci de vérifier votre écran LCD de votre Freebox Server et autoriser l'enreg
 > **Attention:** Les informations fournies par la Freebox sont à considérer comme des identifiants!
 > Ne JAMAIS les divulguer car cela permet d'avoir un accès à votre freebox à distance!
 
-## Configuration
+# Configuration
 
 Pour afficher le module, inserez ceci dans votre ficher `config.js`
 
-### Configuration Minimale
+## Configuration Minimale
 
 Remplacer le contenu de `freebox` par les valeurs de connexion fourni par votre Freebox Server.
 
@@ -77,7 +77,7 @@ Remplacer le contenu de `freebox` par les valeurs de connexion fourni par votre 
 },
 ```
 
-### Configuration Personalisée
+## Configuration Personalisée
 
 Ceci est la configuration par defaut si vous definissez aucune valeurs
 
@@ -160,7 +160,7 @@ Note sur `showEthClientRate`:
 * Ne fonctionne que si un seul appareil est connecté par port ethernet.
 * Activer sur vous n'utiliser pas de swtich/hub sur votre Freebox!
 
-### Legende des icones de connexion
+## Legende des icones de connexion
 
 * ![eth1](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/resources/eth1.png) Connexion depuis le port Ethernet numéro 1
 * ![eth2](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/resources/eth2.png) Connexion depuis le port Ethernet numéro 2
@@ -175,7 +175,7 @@ Note sur `showEthClientRate`:
 * ![VM](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/resources/fromFreeboxOS/VM.svg) Machine Virtuelle
 * ![What](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/resources/fromFreeboxOS/what.svg) Connexion indéterminée
 
-### Legende des icones de norme de connexion wifi
+## Legende des icones de norme de connexion wifi
 
 * <img src="https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/resources/standard/Wi-Fi_1.png" width=20px alt="wifi1" /> Connexion avec la norme 802.11b (wifi 1)
 * <img src="https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/resources/standard/Wi-Fi_2.png" width=20px alt="wifi2" /> Connexion avec la norme 802.11a (wifi 2)
@@ -185,18 +185,18 @@ Note sur `showEthClientRate`:
 * <img src="https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/resources/standard/Wi-Fi_6.png" width=20px alt="wifi6" /> Connexion avec la norme 802.11ax (wifi 6)
 * <img src="https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Freebox/resources/standard/Wi-Fi_7.png" width=20px alt="wifi7" /> Connexion avec la norme 802.11be (wifi 7)
 
-### Personalisation de l'affichage des noms et des icones des appareils connectés
+## Personalisation de l'affichage des noms et des icones des appareils connectés
 
 * Utilisez l'interface `FreeboxOS` de votre Freebox Server (Periphériques Réseau)
 * Utilisez l'application `Freebox Connect` sur votre téléphone (Appareils)
 
-## Notes
+# Notes
 
 * Les essais ont été effectués avec une Freebox Ultra.
 * Merci de me confirmer le bon fonctionnement sur les autres Freebox!
 * Ne fonctionne pas avec les Freebox Crystal et antérieur (API différante)
 
-## Test Freebox
+# Test Freebox
 
 * Ultra: api v11.1 (Freebox OS v4.8)
 * Révolution: api v10.2 (Freebox OS v4.7)

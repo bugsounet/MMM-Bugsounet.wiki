@@ -16,10 +16,6 @@ It will wake up with a Pir sensor, Touch screen or crontab
 
 ## Installation
 
-* **Minimal MagicMirror² version requirement: v2.30.0+bugsounet**
-* **Minimal node version requirement: v20.18.1**
-* **Module: MMM-Bugsounet**
-
 Execute `npm run setup:EXT-Screen` in MMM-Bugsounet module folder.
 
 ```sh

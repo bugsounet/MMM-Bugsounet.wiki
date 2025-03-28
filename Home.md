@@ -8,7 +8,7 @@ This module include:
 * [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV)
 * [EXT-Glassy](EXT%E2%80%90Glassy)
 * [EXT-Librespot]()
-* [EXT-MeteoFrance]()
+* [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance)
 * [EXT-NetatmoThermostat]()
 * [EXT-Pages]()
 * [EXT-PrixCarburants]()

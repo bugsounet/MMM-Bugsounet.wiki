@@ -11,7 +11,7 @@ This module include:
 * [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance)
 * [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat)
 * [EXT-Pages]()
-* [EXT-PrixCarburants]()
+* [EXT-PrixCarburants](EXT%E2%80%90NPrixCarburants)
 * [EXT-RadioPlayer]()
 * [EXT-Saint]()
 * [EXT-Screen]()

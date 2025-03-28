@@ -1,10 +1,8 @@
-# EXT-Screen
-
 After a configured time without any user interaction the display will turn off and hide all modules for economy mode.
 
 It will wake up with a Pir sensor, Touch screen or crontab
 
-## Screenshot
+# Screenshot
 
 ![screenshot1](/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Screen/screenshot/screenshot.png)
 
@@ -14,7 +12,7 @@ It will wake up with a Pir sensor, Touch screen or crontab
 
 ![screenshot3](/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Screen/screenshot/screenshot4.png)
 
-## Installation
+# Installation
 
 Execute `npm run setup:EXT-Screen` in MMM-Bugsounet module folder.
 
@@ -23,7 +21,7 @@ cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run setup:EXT-Screen
 ```
 
-## Configuration
+# Configuration
 
 To display the module insert it in the config.js file.
 
@@ -93,9 +91,9 @@ To display the module insert it in the config.js file.
 },
 ```
 
-### Detailed Configuration
+## Detailed Configuration
 
-#### Root Configuration
+### Root Configuration
 
  | Option  | Description | Type | Default |
  | ------- | --- | --- | --- |
@@ -156,7 +154,7 @@ For some displays, the `getvcp` commands cause the display to turn-on. In these 
 
 ------
 
-#### Pir Sensor Configuration
+### Pir Sensor Configuration
 
 ⚠ **Pir Sensor is not available under windows environement**
 
@@ -180,7 +178,7 @@ For some displays, the `getvcp` commands cause the display to turn-on. In these 
 
 ------
 
-#### Motion Configuration
+### Motion Configuration
 
 This Feature allows to control your screen with a webcam as a motion detector.
 
@@ -204,7 +202,7 @@ sample: `deviceId: "27d8c2a4b894149a2caae146d8f4bea9cd74c528453a5859ab18c2c764d7
 
 ------
 
-#### Cron Configuration
+### Cron Configuration
 
 This is the rule to turn your screen on and off based on a set time event
 
@@ -250,7 +248,7 @@ This number define the day:
 * `5`: Friday
 * `6`: Saturday
 
-##### Sample
+#### Sample
 
 sample if you want to create an event from Monday to Thursday at 07h45:
 
@@ -282,7 +280,7 @@ sample if you want to create an event from Monday to Friday at 17h00
 }
 ```
 
-##### Create ON/OFF events
+#### Create ON/OFF events
 
 Let's create ON and OFF now
 I want to apply this rules:
@@ -330,7 +328,7 @@ Don't be stupid! Don't create an ON event equal to OFF event
 
 ------
 
-#### Touch Configuration
+### Touch Configuration
 
  | Option  | Description | Type | Default |
  | ------- | --- | --- | --- |
@@ -356,7 +354,7 @@ Don't be stupid! Don't create an ON event equal to OFF event
 
 ------
 
-#### Governor Configuration
+### Governor Configuration
 
 ⚠ **Governor is not available under windows environement**
 
@@ -385,7 +383,7 @@ If you want an economy mode of CPU power, `powersave` is the best choice !
 
 ------
 
-#### Sounds Configuration
+### Sounds Configuration
 
 Sounds configuration will play audio file when your screen turn on or off.
 

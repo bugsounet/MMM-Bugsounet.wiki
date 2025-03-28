@@ -4,9 +4,9 @@ This module is an Extented plugins for `EXT-Spotify`
 
 # Installation
 
-Execute `npm run setup:EXT-Librespot` in the MMM-Bugsonet's folder.
+Execute `npm run setup:EXT-Librespot` in the MMM-Bugsounet's folder.
 ```
-cd ~/MagicMirror/modules/MMM-Bugsonet
+cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run setup:EXT-Librespot
 ```
 
@@ -16,7 +16,7 @@ To use this module insert this in the config.js file.
 
 ```js
 {
-  module: 'MMM-Bugsonet/EXTs/EXT-Librespot',
+  module: 'MMM-Bugsounet/EXTs/EXT-Librespot',
   config: {
     debug: false,
     deviceName: "MagicMirror",
@@ -38,7 +38,7 @@ To use this module insert this in the config.js file.
 build `Librespot` player from github source (will take ~30 mins to install!)
 
 ```
-cd ~/MagicMirror/modules/MMM-Bugsonet
+cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run setup:EXT-Librespot:player
 ```
 
@@ -50,7 +50,7 @@ Open your spotify player (on your phone/computer/...)
 
 Select `MagicMirror` (speaker) for music playing destination
 
-MMM-Bugsonet will playing it and displaying any informations from `EXT-Librespot`
+MMM-Bugsounet will playing it and displaying any informations from `EXT-Librespot`
 
 # Logs of `Librespot` player
 

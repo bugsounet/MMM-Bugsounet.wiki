@@ -1,10 +1,10 @@
-EXT-FreeboxTV (French User only)
+# EXT-FreeboxTV (French User only)
 
 Ce module nécessite le plugin `EXT-VLCServer` pour visionner une chaine de TV
 
 Il permet d'afficher, sur votre Mirroir, les chaines de TV de la [Freebox](https://www.free.fr/freebox/).
 
- Voici les chaines actuellement disponibles:
+Voici les chaines actuellement disponibles:
 
 | Nom de la Chaine |
 | ------- |
@@ -46,7 +46,7 @@ Ce module peut-être piloter avec:
 
 * EXT-SmartHome via la liste des sources
 * EXT-TelegramBot pour commander le changement de chaine, volume ou l'arrêt de la TV
-* Par socketNotification (pour developeur)
+* Par socketNotification (pour développeur)
 
 # Installation
 
@@ -91,7 +91,7 @@ Pour afficher le module, insérez ceci dans votre ficher `config.js`
 
 UseLast va permettre mémoriser le dernier volume utilisé (avec `/TVol` de telegramBot), si vous activez la fonction.
 
-# TelegramBot
+# EXT-TelegramBot
 
 Voici la liste des commandes:
 

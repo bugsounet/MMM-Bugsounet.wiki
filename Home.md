@@ -4,7 +4,7 @@ Welcome to [MMM-Bugsounet](MMM%E2%80%90Bugsounet) wiki!
 This module include:
 
 * [EXT-Freebox](EXT%E2%80%90Freebox)
-* [EXT-FreeboxTV]()
+* [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV)
 * [EXT-Glassy]()
 * [EXT-Librespot]()
 * [EXT-MeteoFrance]()

@@ -17,7 +17,7 @@ npm run install:EXT-VLCServer
 
 # Configuration
 
-To display the module insert it in the config.js file.
+For using this module insert this in the config.js file.
 
 ## Minimal configuration
 

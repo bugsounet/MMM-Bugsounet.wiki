@@ -19,8 +19,8 @@ This module include:
 * [EXT-Spotify]()
 * [EXT-Telegrambot]()
 * [EXT-Updates]()
-* [EXT-VLCServer]()
-* [EXT-Volume]()
+* [EXT-VLCServer](EXT%E2%80%90VLCServer)
+* [EXT-Volume](EXT%E2%80%90Volume)
 
 **Warn, you can't use this module and can't use a fork of it. (module self protected)**
 

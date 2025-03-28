@@ -1,4 +1,4 @@
-# EXT-FreeboxTV (French User only)
+**(French User only)**
 
 Ce module nécessite le plugin `EXT-VLCServer` pour visionner une chaine de TV
 

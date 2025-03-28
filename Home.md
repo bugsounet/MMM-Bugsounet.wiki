@@ -23,3 +23,9 @@ This module include:
 * [EXT-Volume]()
 
 **Warn, you can't use this module and can't use a fork of it. (module self protected)**
+
+## Donation
+
+If you love this module, buy me a coffee :)
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TTHRH94Y4KL36&source=url)

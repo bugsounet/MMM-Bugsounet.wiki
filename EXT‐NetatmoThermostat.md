@@ -1,6 +1,6 @@
 # EXT-NetatmoThermostat
 
-![logo](/EXTs/EXT-NetatmoThermostat/resources/netatmo-logo.png)
+![logo](/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-NetatmoThermostat/resources/netatmo-logo.png)
 
 This module display your Netatmo Thermostat informations on MirrorMirror²
 
@@ -8,11 +8,11 @@ This module display your Netatmo Thermostat informations on MirrorMirror²
 
 * Cooling:
 
-![screenshot](/EXTs/EXT-NetatmoThermostat/resources/A_Screenshot_0.png)
+![screenshot](/bugsounet/MMM-Bugsounet/blob/dev//EXTs/EXT-NetatmoThermostat/resources/A_Screenshot_0.png)
 
 * Heating:
 
-![screenshot](/EXTs/EXT-NetatmoThermostat/resources/A_Screenshot_1.png)
+![screenshot](/bugsounet/MMM-Bugsounet/blob/dev//EXTs/EXT-NetatmoThermostat/resources/A_Screenshot_1.png)
 
 ## Install
 

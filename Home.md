@@ -6,7 +6,7 @@ This module include:
 
 * [EXT-Freebox](EXT%E2%80%90Freebox)
 * [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV)
-* [EXT-Glassy]()
+* [EXT-Glassy](EXT%E2%80%90Glassy)
 * [EXT-Librespot]()
 * [EXT-MeteoFrance]()
 * [EXT-NetatmoThermostat]()

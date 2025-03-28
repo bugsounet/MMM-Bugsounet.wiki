@@ -1,4 +1,4 @@
-(French user only)
+**(French user only)**
 
 Ce module permet d'afficher le `Saint du Jour` sur votre Miroir
 

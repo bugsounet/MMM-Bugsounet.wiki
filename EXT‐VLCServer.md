@@ -12,7 +12,7 @@ Execute `npm run install:EXT-VLCServer` in the MMM-Bugsounet's folder.
 
 ```sh
 cd ~/MagicMirror/modules/MMM-Bugsounet
-npm run install:EXT-VLCServer
+npm run setup:EXT-VLCServer
 ```
 
 # Configuration

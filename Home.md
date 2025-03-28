@@ -9,7 +9,7 @@ This module include:
 * [EXT-Glassy](EXT%E2%80%90Glassy)
 * [EXT-Librespot]()
 * [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance)
-* [EXT-NetatmoThermostat]()
+* [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat)
 * [EXT-Pages]()
 * [EXT-PrixCarburants]()
 * [EXT-RadioPlayer]()

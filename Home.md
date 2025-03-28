@@ -10,15 +10,15 @@ This module include:
 * [EXT-Librespot](EXT%E2%80%90Librespot)
 * [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance)
 * [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat)
-* [EXT-Pages]()
+* EXT-Pages
 * [EXT-PrixCarburants](EXT%E2%80%90PrixCarburants)
-* [EXT-RadioPlayer]()
-* [EXT-Saint]()
+* EXT-RadioPlayer
+* [EXT-Saint](EXT%E2%80%90Saint)
 * [EXT-Screen](EXT%E2%80%90Screen)
-* [EXT-SmartHome]()
-* [EXT-Spotify]()
-* [EXT-Telegrambot]()
-* [EXT-Updates]()
+* EXT-SmartHome
+* EXT-Spotify
+* EXT-Telegrambot
+* EXT-Updates
 * [EXT-VLCServer](EXT%E2%80%90VLCServer)
 * [EXT-Volume](EXT%E2%80%90Volume)
 

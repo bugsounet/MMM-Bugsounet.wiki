@@ -1,10 +1,10 @@
-Welcome to the [MMM-Bugsounet](MMM%E2%80%90Bugsounet) wiki!
+Welcome to [MMM-Bugsounet](https://github.com/bugsounet/MMM-Bugsounet/wiki/MMM-Bugsounet) wiki!
 
 **This "all in one" module is only intended for my personal use.**
 
 This module include:
 
-* [EXT-Freebox](EXT%E2%80%90Freebox)
+* [EXT-Freebox](https://github.com/bugsounet/MMM-Bugsounet/wiki/EXT-Freebox)
 * [EXT-FreeboxTV]()
 * [EXT-Glassy]()
 * [EXT-Librespot]()

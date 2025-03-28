@@ -215,4 +215,13 @@ cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run update
 ```
 
-# 
+# Rebuild
+
+Update and reinstall MMM-Bugsounet when MagicMirror is updated (exemple MagicMirror v2.30.x to v2.31.x)
+
+This command can help also if any problem on MMM-Bugsounet (it's equal to make a complete reinstall of this module)
+
+```sh
+cd ~/MagicMirror/modules/MMM-Bugsounet
+npm run rebuild
+```

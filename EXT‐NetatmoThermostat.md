@@ -125,7 +125,7 @@ If you want to tune it, you can change only the desired value
 | signal | BOOLEAN | true | Display signal quality between relay and thermostat |
 | tendency | BOOLEAN | true | Display the temperature tendency arrow |
 
-## Post install: Find your `home_id`
+# Post install: Find your `home_id`
 
 * For this, the module configuration should be present in your `config.js` file
 * Naturally, your MagicMirror² app should be stop at this point :)

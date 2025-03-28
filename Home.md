@@ -1,4 +1,4 @@
-Welcome to the [MMM-Bugsounet](MMM‐Bugsounet) wiki!
+Welcome to the [MMM-Bugsounet](MMM%E2%80%90Bugsounet) wiki!
 
 **This "all in one" module is only intended for my personal use.**
 

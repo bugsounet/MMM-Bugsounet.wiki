@@ -55,7 +55,7 @@ So, manuel installation is nedeed and no help will be given for this
      * Raspbian 11/12 (Bullseye or Bookworm -- 32-bit Version)
      * Raspbian 12 x64 (Bookworm -- 64-bit Version)
  * RPI 3b+ or more 
- * Node: > v20.x.x
+ * Node: > v23.x.x
  * HD screen (1920x1080) or more
 
 **You can't use server mode of MagicMirror² with this module**

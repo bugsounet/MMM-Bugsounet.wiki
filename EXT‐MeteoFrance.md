@@ -1,25 +1,25 @@
-# EXT-MeteoFrance (French user only)
+**(French user only)**
 
 ![logo](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-MeteoFrance/resources/logo.png?raw=true)
 
 `EXT-MeteoFrance` est un module météo qui affiche des informations de prévisions actuelles, horaires et quotidiennes à l'aide des données de l'API MétéoFrance.
 
-## Screenshot
+# Screenshot
 
 ![screenshot](https://raw.githubusercontent.com/bugsounet/MMM-Bugsounet/dev/EXTs/EXT-MeteoFrance/screenshot.png)
 
-## Installation
+# Installation
 
 ```sh
 cd ~/MagicMirror/modules/MMM-Bugsounet
 npm run setup:EXT-MeteoFrance
 ```
 
-## Configuration
+# Configuration
 
 Pour afficher le module, inserez ceci dans votre ficher `config.js`
 
-### Minimale
+## Minimale
 
 ```js
 {
@@ -34,7 +34,7 @@ Pour afficher le module, inserez ceci dans votre ficher `config.js`
 },
 ```
 
-### Personalisée
+## Personalisée
 
 ```js
 {
@@ -72,7 +72,7 @@ Pour afficher le module, inserez ceci dans votre ficher `config.js`
 },
 ```
 
-### Caractéristiques des Options
+## Caractéristiques des Options
 
 | Option  | Description | Type | Defaut |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Pour afficher le module, inserez ceci dans votre ficher `config.js`
 | rotateInterval | Intervalle d'affichage entre chaque d'une ville. **Note:** Cette option est inactive lorqu'une unique ville est utilisée. | number | 30000 |
 | place | Nom de la ville à afficher. **Note:** il est possible d'afficher plusieures villes avec ce format: `place: [ "Paris", "Marseille", "Lille" ]` | String ou Array of String | "Paris" |
 
-#### Options `display`
+### Options `display`
 
 | Option  | Description | Type | Defaut |
 | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ Pour afficher le module, inserez ceci dans votre ficher `config.js`
 | DailyForecast | Affiche les prévisions des jours suivants. | boolean | true |
 | MMBackground | Affiche le fond d'écran dymamique sur MagicMirror² | boolean | true |
 
-#### Options `personalize`
+### Options `personalize`
 
 | Option  | Description | Type | Defaut |
 | --- | --- | --- | --- |

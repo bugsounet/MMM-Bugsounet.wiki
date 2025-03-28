@@ -2,11 +2,11 @@
 
 This module allows to add a glass effect to MagicMirror² modules
 
-## Screenshot
+# Screenshot
 
 ![Screenshot](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Glassy/Screenshot.png?raw=true)
 
-## Install
+# Install
 
 Execute `npm run setup:EXT-Glassy` from MMM-Bugsounet folder.
 
@@ -15,9 +15,9 @@ Execute `npm run setup:EXT-Glassy` from MMM-Bugsounet folder.
   npm run setup:EXT-Glassy
 ```
 
-## Configuration
+# Configuration
 
-### Simple Sample
+## Simple Sample
 
 This sample allow to apply glassy effect to all modules with default configuration.
 
@@ -28,7 +28,7 @@ This sample allow to apply glassy effect to all modules with default configurati
 },
 ```
 
-### Personalized Sample
+## Personalized Sample
 
 This example is the default configuration for customization
 
@@ -60,7 +60,7 @@ This example is the default configuration for customization
 },
 ```
 
-### Configuration Structure
+## Configuration Structure
 
 | field | type | default | description |
 | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ This example is the default configuration for customization
 | mirrorBackgroundFile | STRING | "default.jpg" | Filename of the background (must be in `resources` folder) |
 | mirrorBackgroundOnSuspend | BOOLEAN | true | Display Background when `EXT-Glassy` is suspended. |
 
-### Notes
+# Notes
 
 * Find an RGB color: see [rgbcolorpicker](https://rgbcolorpicker.com/) website
   * In this module RGB Color feature  `x,y,z` is the result of rgb(`x,y,z`)

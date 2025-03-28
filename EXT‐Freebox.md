@@ -16,7 +16,7 @@ EXT-Freebox permet d'afficher, sur votre Mirroir, divers informations de votre [
 
 ## Installation
 
-* Clonez le module dans le dossier module:
+* Exécuter l'installation du module depuis le dossier MMM-Bugsounet:
 
 ```sh
 cd ~/MagicMirror/modules/MMM-Bugsounet

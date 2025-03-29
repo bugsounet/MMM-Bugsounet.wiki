@@ -18,7 +18,7 @@ This module include:
 * EXT-SmartHome
 * EXT-Spotify
 * EXT-Telegrambot
-* EXT-Updates
+* [EXT-Updates](EXT%E2%80%90Updates)
 * [EXT-VLCServer](EXT%E2%80%90VLCServer)
 * [EXT-Volume](EXT%E2%80%90Volume)
 

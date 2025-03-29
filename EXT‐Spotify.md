@@ -73,7 +73,7 @@ In RPI Desktop, log in in a Terminal (you can use VNC)
 
 ```sh
 cd ~/MagicMirror/modules/MMM-Bugsounet
-npm run token:EXT-Spotify
+npm run setup:EXT-Spotify:token
 ```
 
 Then, Allowance dialog popup will be opened. You MUST LOG IN and accept connect to create a token.

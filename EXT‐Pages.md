@@ -7,7 +7,7 @@ You should ask other developers to add a notification to their modules, or add o
 This module is an Extented plugins for `MMM-Bugsounet`
 
 # ScreenShot
-![Example]()
+![Example](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/EXTs/EXT-Pages/example.webp)
 
 # Installation
 

@@ -19,7 +19,7 @@ This module include:
 | [EXT-Screen](EXT%E2%80%90Screen) | ALL | After a configured time without any user interaction the display will turn off and hide all modules for economy mode. |
 | EXT-SmartHome | ALL | Under Writing... |
 | [EXT-Spotify](EXT%E2%80%90Spotify) | ALL | Show current Spotify playback of any devices. |
-| EXT-Telegrambot | ALL | Under Writing... |
+| [EXT-TelegramBot](EXT%E2%80%90TelegramBot) | ALL | Control Bugsounet's modules from Telegram |
 | [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. |
 | [EXT-VLCServer](EXT%E2%80%90VLCServer) | ALL | Play wanted media with VLC. |
 | [EXT-Volume](EXT%E2%80%90Volume) | ALL | Sound volume level controler. |

@@ -16,7 +16,7 @@ This module include:
 * [EXT-Saint](EXT%E2%80%90Saint)
 * [EXT-Screen](EXT%E2%80%90Screen)
 * EXT-SmartHome
-* EXT-Spotify
+* [EXT-Spotify](EXT%E2%80%90Spotify)
 * EXT-Telegrambot
 * [EXT-Updates](EXT%E2%80%90Updates)
 * [EXT-VLCServer](EXT%E2%80%90VLCServer)

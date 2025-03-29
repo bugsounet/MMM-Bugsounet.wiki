@@ -14,7 +14,7 @@ This module include:
 | [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat) | ALL | Display your Netatmo Thermostat informations. |
 | [EXT-Pages](EXT%E2%80%90Pages) | ALL | Allows to have animated pages. |
 | [EXT-PrixCarburants](EXT%E2%80%90PrixCarburants) | FR Only | Affiche les prix des carburants des stations selon votre code postal.|
-| EXT-RadioPlayer | ALL | |
+| [EXT-RadioPlayer](EXT%E2%80%90RadioPlayer) | ALL | Play radio station |
 | [EXT-Saint](EXT%E2%80%90Saint) | FR Only | Affiche le Saint du Jour. |
 | [EXT-Screen](EXT%E2%80%90Screen) | ALL | After a configured time without any user interaction the display will turn off and hide all modules for economy mode. |
 | EXT-SmartHome | ALL | |

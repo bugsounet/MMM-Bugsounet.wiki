@@ -12,7 +12,7 @@ This module include:
 | [EXT-Librespot](EXT%E2%80%90Librespot) | ALL | Allows to play Spotify music with Librespot. |
 | [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance) | FR Only | Affiche des informations de prévisions actuelles, horaires et quotidiennes à l'aide des données de l'API MétéoFrance. |
 | [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat) | ALL | Display your Netatmo Thermostat informations. |
-| EXT-Pages | ALL | |
+| [EXT-Pages](EXT%E2%80%90Pages) | ALL | Allows to have animated pages. |
 | [EXT-PrixCarburants](EXT%E2%80%90PrixCarburants) | FR Only | Affiche les prix des carburants des stations selon votre code postal.|
 | EXT-RadioPlayer | ALL | |
 | [EXT-Saint](EXT%E2%80%90Saint) | FR Only | Affiche le Saint du Jour. |

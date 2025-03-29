@@ -132,8 +132,8 @@ If you want to tune it, you can change only the desired value
 * Run this command:
 
 ```sh
-cd ~/MagicMirror/modules/MMM-Bugsounet/EXTs/EXT-NetatmoThermostat
-npm run check
+cd ~/MagicMirror/modules/MMM-Bugsounet
+npm run setup:EXT-NetatmoThermostat:check
 ```
 
 This script will read your `config.js` file and find your module configuration.

@@ -37,7 +37,8 @@ This is the default configuration if no values are defined
     autoRestart: true,
     logToConsole: true,
     timeout: 2*60*1000,
-    welcome: true
+    welcome: true,
+    watchdog: true
   }
 },
 ```
@@ -50,8 +51,9 @@ This is the default configuration if no values are defined
 |autoUpdate | If you want an automated update process, just activate it! | BOOLEAN | true
 |autoRestart | Restart MagicMirror after update automatically. | BOOLEAN | true
 |logToConsole | Log update process and result in console. | BOOLEAN | true
-|timeout | maximum execution time of an update in ms | NUMBER | 2 * 60 * 1000
+|timeout | Maximum execution time of an update in ms | NUMBER | 2 * 60 * 1000
 |welcome | Informs MagicMirror² PID process number at startup | BOOLEAN | true |
+|watchdog | Checks all processes and ensures that MagicMirror² is run only once | BOOLEAN | true |
 
 # Notes:
 

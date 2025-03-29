@@ -1,3 +1,10 @@
+---
+
+**This module is under testing**<br>
+**Planed to be release at 2025-04-01**
+
+---
+
 Welcome to [MMM-Bugsounet](MMM%E2%80%90Bugsounet) wiki!
 
 **This "all in one" module is only intended for my personal use.**

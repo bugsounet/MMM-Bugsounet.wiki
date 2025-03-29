@@ -211,7 +211,7 @@ sample of `Bugsounet-PAGES_NUMBER_IS` response:
 }
 ```
 
-## Notes
+# Notes
 
 This module keeps track of pages by their index rather than their page number,
 so the leftmost page has an index of 0, the page to the right of that has an

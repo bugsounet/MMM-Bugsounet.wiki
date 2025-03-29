@@ -4,23 +4,25 @@ Welcome to [MMM-Bugsounet](MMM%E2%80%90Bugsounet) wiki!
 
 This module include:
 
-* [EXT-Freebox](EXT%E2%80%90Freebox)
-* [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV)
-* [EXT-Glassy](EXT%E2%80%90Glassy)
-* [EXT-Librespot](EXT%E2%80%90Librespot)
-* [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance)
-* [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat)
-* EXT-Pages
-* [EXT-PrixCarburants](EXT%E2%80%90PrixCarburants)
-* EXT-RadioPlayer
-* [EXT-Saint](EXT%E2%80%90Saint)
-* [EXT-Screen](EXT%E2%80%90Screen)
-* EXT-SmartHome
-* [EXT-Spotify](EXT%E2%80%90Spotify)
-* EXT-Telegrambot
-* [EXT-Updates](EXT%E2%80%90Updates)
-* [EXT-VLCServer](EXT%E2%80%90VLCServer)
-* [EXT-Volume](EXT%E2%80%90Volume)
+| Module | Language | Description |
+| ------- | --- | --- |
+| [EXT-Freebox](EXT%E2%80%90Freebox) | FR Only | Permet d'afficher divers informations de votre [Freebox](https://www.free.fr/freebox/) en temps réél. |
+| [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV) | FR Only | Permet d'afficher les chaînes de TV de la [Freebox](https://www.free.fr/freebox/). |
+| [EXT-Glassy](EXT%E2%80%90Glassy) | ALL | Allows to add a glass effect to MagicMirror² modules. |
+| [EXT-Librespot](EXT%E2%80%90Librespot) | ALL | Allows to play Spotify music with Librespot. |
+| [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance) | FR Only | Affiche des informations de prévisions actuelles, horaires et quotidiennes à l'aide des données de l'API MétéoFrance. |
+| [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat) | ALL | Display your Netatmo Thermostat informations. |
+| EXT-Pages | ALL | |
+| [EXT-PrixCarburants](EXT%E2%80%90PrixCarburants) | FR Only | Affiche les prix des carburants des stations selon votre code postal.|
+| EXT-RadioPlayer | ALL | |
+| [EXT-Saint](EXT%E2%80%90Saint) | FR Only | Affiche le Saint du Jour. |
+| [EXT-Screen](EXT%E2%80%90Screen) | ALL | After a configured time without any user interaction the display will turn off and hide all modules for economy mode. |
+| EXT-SmartHome | ALL | |
+| [EXT-Spotify](EXT%E2%80%90Spotify) | ALL | Show current Spotify playback of any devices. |
+| EXT-Telegrambot | ALL | |
+| [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. |
+| [EXT-VLCServer](EXT%E2%80%90VLCServer) | ALL | Play wanted media with VLC. |
+| [EXT-Volume](EXT%E2%80%90Volume) | ALL | Sound volume level controler. |
 
 **Warn, you can't use this module and can't use a fork of it. (module self protected)**
 

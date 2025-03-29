@@ -35,7 +35,7 @@ To display the module insert it in the config.js file.
     idleInterval: 10000,
     CLIENT_ID: "",
     CLIENT_SECRET: "",
-    mini: true,
+    mini: true
   }
 },
 ```

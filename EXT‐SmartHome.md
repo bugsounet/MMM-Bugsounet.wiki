@@ -134,5 +134,4 @@ sample: `http://demo.bugsounet.fr` (replace `demo.bugsounet.fr` by yours)
 
 ![nginx]()
 
-
-<Under Writing>
+**Under Writing**

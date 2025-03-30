@@ -9,7 +9,7 @@ In addition, you can use some plugins:
 
 # Screenshot
 
-![screenshot]()
+![screenshot](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-Spotify.png)
 
 # Installation
 

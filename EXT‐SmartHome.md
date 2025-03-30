@@ -88,7 +88,7 @@ Notes:
 
 why ?<br>
 You will have access from internet to `MMM-Bugsounet` so, for security, it's better to don't use default `username` and `password`<br>
-`EXT-SmartHome` will use `EXT-Website` http(s) server for google smarthome serving<br>
+`EXT-SmartHome` will use `MMM-Bugsounet` http(s) server for google smarthome serving<br>
 [This part](https://github.com/bugsounet/MMM-Bugsounet/wiki/MMM%E2%80%90Bugsounet#configuration) will help and replace it by your own !
 
 Note: We don't change `username` and `password` of `EXT-SmartHome` at this moment

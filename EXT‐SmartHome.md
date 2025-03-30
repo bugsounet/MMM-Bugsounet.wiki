@@ -93,4 +93,46 @@ You will have access from internet to `MMM-Bugsounet` so, for security, it's bet
 
 Note: We don't change `username` and `password` of `EXT-SmartHome` at this moment
 
+## Domaine name with fixed WAN ip address or DynDNS
+
+### What's IP WAN /IP LAN ?
+
+* `IP WAN` is your ip from Internet
+* `IP LAN` is your device ip from your local network (inside your home)
+
+### What's a domain name and a sub-domain ?
+
+* a domaine sample it's like `bugsounet.fr`
+* a sub-domain it's like `forum.bugsounet.fr` (`forum` is the sub-domain)
+
+--> If you have a domaine name and an fixed WAN ip address:
+
+create a sub-domaine and redirect it to your WAN ip
+
+--> if you have a dyndns domain name, verify if really redirect to your WAN adress
+
+### External connect port (from internet)
+
+SmartHome need 2 ports:
+
+* `80`: for create http server and initialize https protocol
+* `443`: for using https protocol with SmartHome and Google SmartHome
+
+**Enter inside your router setting and redirect this 2 ports to your raspberry pi LAN ip address**
+
+### My Sample value used in this wiki
+
+sub-domaine name: `demo.bugsounet.fr`
+
+### When routing done, check if this is configured correctly
+
+Open the webpage with your `sub-domaine` name (or dyn-dns)
+
+sample: `http://demo.bugsounet.fr` (replace `demo.bugsounet.fr` by yours)
+
+**If works: You must have the `nginx` default page**
+
+![nginx]()
+
+
 <Under Writing>

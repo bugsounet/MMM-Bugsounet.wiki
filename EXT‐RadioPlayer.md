@@ -4,6 +4,10 @@ This module is an Extented plugins for `MMM-Bugsounet`
 
 This module need `EXT-VLCServer` plugin for playing any radio station
 
+# Screenshot
+
+![](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-RadioPlayer.png)
+
 # Installation
 
 Execute `npm run setup:EXT-RadioPlayer` in the MMM-Bugsounet's folder.

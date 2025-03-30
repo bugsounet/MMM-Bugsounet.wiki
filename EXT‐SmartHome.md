@@ -18,11 +18,11 @@ So I tried to simplify as much as possible (as usual) the installation<br>
 
 # Screenshot
 
-## Google Home `MMM-Bugsounet` icon:
+## Google Home `MMM-Bugsounet` icon
 
 ![MMM-Bugsounet]()
 
-## On the App:
+## On the App
 ![app1]()
 
 ![app2]()

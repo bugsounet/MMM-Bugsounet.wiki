@@ -25,17 +25,15 @@ You can't using any plugins without main `MMM-Bugsounet` module
 # Screenshots of the website
 
 ## Terminal
-![terminal.png]()
+![Terminal](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/Terminal.png)
 
-![terminal2.png]()
 ## MagicMirror² Configuration
-![mm_config.png]()
+![MMConfig](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/MMConfig.png)
+
+![MMConfig2](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/MMConfig2.png)
+
 ## Tools Box
-![toolsbox.png]()
-## System Box
-![systembox.png]()
-## System Information
-![sysinfo.png]()
+![Tools](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/Tools.png)
 
 # Installation
 

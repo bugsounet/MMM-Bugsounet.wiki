@@ -1,3 +1,9 @@
+---
+
+**Under Writing**
+
+---
+
 I think, you know the Google Home app of your smartphone<br>
 It is used to control the connected devices<br>
 We are therefore going to create the extension in order to control MMM-Bugsounet from this application!<br>
@@ -133,5 +139,3 @@ sample: `http://demo.bugsounet.fr` (replace `demo.bugsounet.fr` by yours)
 **If works: You must have the `nginx` default page**
 
 ![nginx]()
-
-**Under Writing**

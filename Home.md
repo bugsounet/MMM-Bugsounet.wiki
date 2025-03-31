@@ -13,6 +13,8 @@ This module include:
 
 | Module | Language | Description |
 | ------- | --- | --- |
+| EXT-Assistant | ALL | -Under Coding- Google Assistant SDK |
+| EXT-Detector | ALL | -Under Coding- Wake up Assistant |
 | [EXT-Freebox](EXT%E2%80%90Freebox) | FR Only | Permet d'afficher divers informations de votre [Freebox](https://www.free.fr/freebox/) en temps réél. |
 | [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV) | FR Only | Permet d'afficher les chaînes de TV de la [Freebox](https://www.free.fr/freebox/). |
 | [EXT-Glassy](EXT%E2%80%90Glassy) | ALL | Allows to add a glass effect to MagicMirror² modules. |

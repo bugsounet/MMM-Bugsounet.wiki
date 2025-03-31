@@ -1,7 +1,6 @@
 ---
 
-**This module is under Testing**<br>
-**Planed to be release at 2025-04-01**
+**This module is under Testing**
 
 ---
 

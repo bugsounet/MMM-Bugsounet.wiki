@@ -139,3 +139,8 @@ sample: `http://demo.bugsounet.fr` (replace `demo.bugsounet.fr` by yours)
 **If works: You must have the `nginx` default page**
 
 ![nginx]()
+
+# Create a new Project
+
+Create a new Project Connect to [Google Home Console](https:⁄⁄console.home.google.com)
+

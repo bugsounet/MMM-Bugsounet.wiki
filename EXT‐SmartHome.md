@@ -140,7 +140,53 @@ sample: `http://demo.bugsounet.fr` (replace `demo.bugsounet.fr` by yours)
 
 ![nginx]()
 
-# Create a new Project
+## Create a new Project
 
-Create a new Project Connect to [Google Home Console](https:⁄⁄console.home.google.com)
+Connect to [Google Home Console](https://console.home.google.com/)
 
+![1_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/1_CreateProject.png)
+![2_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/2_CreateProject.png)
+
+### Name it `MMM-Bugsounet` (and make it in accord with your language and country)
+
+![3_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/3_CreateProject.png)
+
+### Add cloud-to-cloud integration
+
+![4_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/4_CreateProject.png)
+
+### skip Resources Documentation by clicking on `Next: Develop`
+
+![5_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/5_CreateProject.png)
+
+### Let's Setup now, click on `Next: Setup`
+
+![6_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/6_CreateProject.png)
+
+fill the required fields (like the screenshot):
+
+* `Integration name`: `EXT-SmartHome`
+* `Device type`: select `TV`
+* `App Icon`: upload your own avatar (144x144px)
+
+![7_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/7_CreateProject.png)
+
+Account Linking:
+
+* `Client ID`: Enter your prefered Client login (as you wish) and note it in your NotePad as Client ID
+* `Client secret`: enter the `password` used in the config of EXT-SmartHome (or report on it)
+
+**Don't Forget to change password field of the EXT-SmartHome config and make it in accord !**
+**For security: don't use admin as password**
+
+![8_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/8_CreateProject.png)
+
+any URLs: Replace `demo.bugsounet.fr` by your sub-domain or your dyndns address
+
+![9_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/9_CreateProject.png)
+
+check this:
+
+![10_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/10_CreateProject.png)
+
+And Save it !

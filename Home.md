@@ -32,7 +32,7 @@ This module include:
 | [EXT-VLCServer](EXT%E2%80%90VLCServer) | ALL | Play wanted media with VLC. |
 | [EXT-Volume](EXT%E2%80%90Volume) | ALL | Sound volume level controler. |
 
-**Warn, you can't use this module and can't use a fork of it. (module self protected)**
+**Warn, you can't fork this module. (module self protected)**
 
 ## Donation
 

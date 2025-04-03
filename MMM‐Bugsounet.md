@@ -44,7 +44,7 @@ For OSX machines, auto install script is not yet implented.
 So, manuel installation is nedeed and no help will be given for this
 
 # Pre-requirements:
- * MagicMirror v2.30.0 and more
+ * MagicMirror v2.31.0 and more
  * [MagicMirror²](https://docs.magicmirror.builders/) must NOT be installed with sudo command
  * MagicMirror² must be installed according to the magicmirror website (and NOT with any other internet tutorial!)
 

@@ -32,11 +32,9 @@ So I tried to simplify as much as possible (as usual) the installation<br>
 ## On the App
 ![app1](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/1_app.jpg)
 
-![app2]()
+![app2](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/2_app.jpg)
 
-![app3]()
-
-![app4]()
+![app3](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/3_app.jpg)
 
 # What can this plugin do?
 

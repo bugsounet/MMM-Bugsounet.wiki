@@ -459,4 +459,94 @@ Some screenshot are in `French` language (I can't change in other language sorry
 
 ![mirror.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/MMM-BugsounetDevice.jpg)
 
-**Under Writing**
+## How use it
+
+### From device page
+
+#### Using EXT-Screen
+
+A short press on `Magic Mirror` app: will force to turn on or off your screen
+
+#### Using EXT-Volume
+
+A slide left/right on `Magic Mirror` app: will control the volume of your speaker
+
+### Long press on `MagicMirror` app
+
+* That will open all functionalities.
+* It's depend of used plugins and compatibilities.
+
+Plugins compatibilities List:
+
+* EXT-Screen
+* EXT-Volume
+* EXT-Spotify
+* EXT-FreeboxTV
+* EXT-Pages
+* EXT-RadioPlayer
+
+#### EXT-Volume
+
+![EXT-Volume](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/EXT-Volume.png)
+
+Control your volume and Mute/unMute speaker
+
+#### EXT-Screen
+
+![EXT-Screen](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/EXT-Screen.png)
+
+Allows to Turn ON / OFF your screen
+
+When you force turn OFF:
+
+`EXT-Screen` is not able to wake up it with a pir sensor!
+
+In reverse, when you turn ON your screen:
+
+`EXT-Screen` will works
+
+#### EXT-Spotify
+
+![EXT-Spotify](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/EXT-Spotify.png)
+
+You can control:
+* Play
+* Pause
+* Previous
+* Next
+
+#### EXT-FreeboxTV
+ 
+All TV Channels are available on `sources`.
+
+The Channel name start with `TV`
+
+![EXT-FreeboxTV](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/EXT-FreeboxTV.jpg)
+
+#### EXT-RadioPlayer
+ 
+All Radio are available on `sources`.
+
+The Radio name start with `Radio`
+
+![EXT-RadioPlayer](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/EXT-Radio.png)
+
+#### EXT-Pages
+
+You can control `EXT-Pages` with Channel `+` and Channel `-`
+
+![EXT-Pages](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/EXT-Pages.png)
+ 
+#### Other command on `Sources`
+
+![stop](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/2_app.jpg)
+
+* `Stop`: will stop all plugins
+
+![other](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/otherCommands.png)
+
+* `Restart MagicMirror²`
+* `Close MagicMirror²`
+* `Reboot System`
+* `Shutdown System`
+ 

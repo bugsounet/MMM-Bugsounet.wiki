@@ -259,4 +259,32 @@ and select `Service Account Token Creator`
 
 click on `Continue` and click `Done`
 
+## DownLoad `credentials`
+
+### Go back again to `Credentials`
+
+![credentials3.png]()
+
+### Select `EXT-SmartHome` account in `Service Account` section
+
+![credentials4.png]()
+
+### Select `KEYS`
+
+![credentials5.png]()
+
+### Click on `ADD KEY` and select `Create new key`
+
+![credentials6.png]()
+
+### `CREATE` the key in `JSON` format
+
+![credentials7.png]()
+
+**The file will be generated and the download will start automatically**
+
+## Copy credentials to `EXT-SmartHome`
+
+Rename the downloaded file to `smarthome.json` and past it to `~/MagicMirror/modules/MMM-Bugsounet/EXTs/EXT-SmartHome` folder
+
 **Under Writing**

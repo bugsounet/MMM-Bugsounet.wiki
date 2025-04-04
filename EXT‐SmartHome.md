@@ -436,23 +436,23 @@ Some screenshot are in `French` language (I can't change in other language sorry
 
 ![devices.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/devices.png)
 
-3. Add Device
+### Add Device
 
 ![add.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/add.png)
 
-4. This device `works with Google`
+### This device `works with Google`
 
 ![workswithgoogle.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/workswithgoogle.png)
 
-5. Search `EXT-SmartHome` and click on `[test] EXT-Smarthome` (with your defined icon)
+### Search `EXT-SmartHome` and click on `[test] EXT-Smarthome` (with your defined icon)
 
 ![EXT-SmartHome.jpg](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/EXT-SmartHome.jpg)
 
-6. Enter your `EXT-SmartHome` `username` and `password`
+### Enter your `EXT-SmartHome` `username` and `password`
 
 ![smarthomelogin.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/SmartHomeLogin.png)
 
-7. Discover your `Magic Mirror` remote App !
+### Discover your `Magic Mirror` remote App !
 
 ![mirror.png]()
 

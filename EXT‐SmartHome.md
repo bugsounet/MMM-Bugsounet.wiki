@@ -140,7 +140,7 @@ sample: `http://demo.bugsounet.fr` (replace `demo.bugsounet.fr` by yours)
 
 ![nginx]()
 
-## Create a new Project
+## Create a new Google Home Project
 
 Connect to [Google Home Console](https://console.home.google.com/)
 

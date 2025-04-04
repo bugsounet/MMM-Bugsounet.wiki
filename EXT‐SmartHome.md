@@ -1,10 +1,3 @@
----
-
-* Not complete -> Under Writing
-* Some screenshot are missing: will be generated when wiki done :)
-
----
-
 I think, you know the Google Home app of your smartphone<br>
 It is used to control the connected devices<br>
 We are therefore going to create the extension in order to control MMM-Bugsounet from this application!<br>

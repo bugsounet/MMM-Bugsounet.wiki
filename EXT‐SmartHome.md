@@ -139,7 +139,7 @@ sample: `http://demo.bugsounet.fr` (replace `demo.bugsounet.fr` by yours)
 
 **If works: You must have the `nginx` default page**
 
-![nginx]()
+![nginx](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/nginx.png)
 
 ## Create a new Google Home Project
 

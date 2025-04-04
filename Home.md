@@ -1,9 +1,3 @@
----
-
-**This module is under Testing**
-
----
-
 Welcome to [MMM-Bugsounet](MMM%E2%80%90Bugsounet) wiki!
 
 **This "all in one" module is only intended for my personal use.**
@@ -12,8 +6,6 @@ This module include:
 
 | Module | Language | Description |
 | ------- | --- | --- |
-| EXT-Assistant | ALL | -Under Coding- Google Assistant SDK |
-| EXT-Detector | ALL | -Under Coding- Wake up Assistant |
 | [EXT-Freebox](EXT%E2%80%90Freebox) | FR Only | Permet d'afficher divers informations de votre [Freebox](https://www.free.fr/freebox/) en temps réél. |
 | [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV) | FR Only | Permet d'afficher les chaînes de TV de la [Freebox](https://www.free.fr/freebox/). |
 | [EXT-Glassy](EXT%E2%80%90Glassy) | ALL | Allows to add a glass effect to MagicMirror² modules. |
@@ -33,6 +25,23 @@ This module include:
 | [EXT-Volume](EXT%E2%80%90Volume) | ALL | Sound volume level controler. |
 
 **Warn, you can't fork this module. (module self protected)**
+
+## Coming soon (Under-[re]Coding)
+
+| Module | Language | Description |
+| ------- | --- | --- |
+| EXT-Assistant | ALL | Google Assistant SDK |
+| EXT-Detector | ALL | Wake up Assistant |
+| EXT-Background | ALL | Change Assistant Background |
+| EXT-Browser | ALL | Display browser |
+| EXT-GooglePhotos | ALL | Diwplay Photos from Google Photos API |
+| EXT-KeyBoard | ALL | Control MagicMirror² from keyboard |
+| EXT-MusicPlayer | ALL | Play music from USB stick or from local folder |
+| EXT-Photos | ALL | Display Assistant Photos |
+| EXT-StreamDeck | ALL | Control MagicMirror from `elgato` stream deck|
+| EXT-Touch | ALL | Control EXT-Assisant with touch screen |
+| EXT-YouTube | ALL | Display Youtube video |
+| EXT-YouTubeCast | ALL | Cast YouTube on your mirror |
 
 ## Donation
 

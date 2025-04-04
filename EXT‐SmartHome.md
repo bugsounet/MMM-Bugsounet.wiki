@@ -450,7 +450,7 @@ Some screenshot are in `French` language (I can't change in other language sorry
 
 6. Enter your `EXT-SmartHome` `username` and `password`
 
-![smarthomelogin.png](/resources/smarthome/smarthomelogin.png)
+![smarthomelogin.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/SmartHomeLogin.png)
 
 7. Discover your `Magic Mirror` remote App !
 

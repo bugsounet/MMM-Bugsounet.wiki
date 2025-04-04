@@ -406,7 +406,7 @@ For this sample, I have used `demo.bugsounet.fr` as sample domain name
 
 https://demo.bugsounet.fr
 
-![login.png]()
+![login.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/login.png)
 
 You must have `MMM-Bugsounet` login page
 
@@ -414,9 +414,9 @@ You must have `MMM-Bugsounet` login page
 
 https://demo.bugsounet.fr/smarthome
 
-![smarthome.png]()
+![smarhomeTest.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/smarhomeTest.png)
 
-You must discover `EXT-SmartHome` test page
+You must discover `SmartHome` test page
 
 **Yeah, You have now access to `MMM-Bugsounet` everywhere in the world !**
 

@@ -263,7 +263,7 @@ click on `Continue` and click `Done`
 
 ### Go back again to `Credentials`
 
-![credentials3.png]()
+![1_Credentials.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/1_Credentials.png)
 
 ### Select `EXT-SmartHome` account in `Service Account` section
 

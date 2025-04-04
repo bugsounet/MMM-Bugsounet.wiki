@@ -422,4 +422,40 @@ You must discover `SmartHome` test page
 
 ## Make a link with Google Home app
 
+When your `Google Home Project` is created, Maybe you have to wait ~1 hour before app can works.
+
+So, If Google display rehash error, don't panic and retry later !
+
+Some screenshot are in `French` language (I can't change in other language sorry), so Refer to icons
+
+### Open Google Home app from your Phone
+
+![googlehome.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/googlehome.png)
+
+### Open Devices
+
+![devices.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/devices.png)
+
+3. Add Device
+
+![add.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/add.png)
+
+4. This device `works with Google`
+
+![workswithgoogle.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/workswithgoogle.png)
+
+5. Search `EXT-SmartHome` and click on `[test] EXT-Smarthome` (with your defined icon)
+
+![EXT-SmartHome.jpg](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/EXT-SmartHome.jpg)
+
+6. Enter your `EXT-SmartHome` `username` and `password`
+
+![smarthomelogin.png](/resources/smarthome/smarthomelogin.png)
+
+7. Discover your `Magic Mirror` remote App !
+
+![mirror.png]()
+
+
+
 **Under Writing**

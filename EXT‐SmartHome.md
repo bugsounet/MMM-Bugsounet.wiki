@@ -290,7 +290,7 @@ Try this prepared command:
 
 ```sh
 cd ~/MagicMirror/modules/MMM-Bugsounet
-npm run setup:EXT-Smarthome:Smarthome
+npm run setup:EXT-SmartHome:SmartHome
 ```
 
 ### `What is your domain name?`

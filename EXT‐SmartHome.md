@@ -220,3 +220,7 @@ Let's configure `HomeGraph` for live update in Google Home App
 #### Wait for activation
 
 ![6_cloud](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/6_Cloud.png)
+
+## create credentials
+
+**Under Writing**

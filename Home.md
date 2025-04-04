@@ -17,7 +17,7 @@ This module include:
 | [EXT-RadioPlayer](EXT%E2%80%90RadioPlayer) | ALL | Play radio station |
 | [EXT-Saint](EXT%E2%80%90Saint) | FR Only | Affiche le Saint du Jour. |
 | [EXT-Screen](EXT%E2%80%90Screen) | ALL | After a configured time without any user interaction the display will turn off and hide all modules for economy mode. |
-| [EXT-SmartHome](EXT%E2%80%90SmartHome) | ALL | Control `MMM-Bugsounet` from your smartphone with Google Home app. (Under Writing...) |
+| [EXT-SmartHome](EXT%E2%80%90SmartHome) | ALL | Control `MMM-Bugsounet` from your smartphone with Google Home app. |
 | [EXT-Spotify](EXT%E2%80%90Spotify) | ALL | Show current Spotify playback of any devices. |
 | [EXT-TelegramBot](EXT%E2%80%90TelegramBot) | ALL | Control Bugsounet's modules from Telegram |
 | [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. |

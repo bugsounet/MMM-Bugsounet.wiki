@@ -229,15 +229,15 @@ Select `API & Services` -> `Credentials`
 
 `Create Credentials`
 
-![credentials2.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/2_Credentials.png)
+![2_Credentials](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/2_Credentials.png)
 
 Select `Service Account`
 
-![serviceaccount.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/3_Credentials.png)
+![3_Credentials](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/3_Credentials.png)
 
 ### Step 1:
 
-![serviceaccount1.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/4_Credentials.png)
+![4_Credentials](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/4_Credentials.png)
 
 Service account name: `EXT-SmartHome`
 Service account ID : it's auto complete... don't touch it !
@@ -247,7 +247,7 @@ And... `Create and continue`
 
 ### Step 2:
 
-![serviceaccount2.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/5_Credentials.png)
+![5_Credentials](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/5_Credentials.png)
 
 `Select a role` and search `token`
 
@@ -255,7 +255,7 @@ And... `Create and continue`
 
 and select `Service Account Token Creator`
 
-![serviceaccount3.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/6_Credentials.png)
+![6_Credentials](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/6_Credentials.png)
 
 click on `Continue` and click `Done`
 
@@ -267,19 +267,19 @@ click on `Continue` and click `Done`
 
 ### Select `EXT-SmartHome` account in `Service Account` section
 
-![credentials4.png]()
+![7_Credentials.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/7_Credentials.png)
 
 ### Select `KEYS`
 
-![credentials5.png]()
+![8_Credentials.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/8_Credentials.png)
 
 ### Click on `ADD KEY` and select `Create new key`
 
-![credentials6.png]()
+![9_Credentials.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/9_Credentials.png)
 
 ### `CREATE` the key in `JSON` format
 
-![credentials7.png]()
+![10_Credentials.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/10_Credentials.png)
 
 **The file will be generated and the download will start automatically**
 

@@ -173,11 +173,11 @@ fill the required fields (like the screenshot):
 
 Account Linking:
 
-* `Client ID`: Enter your prefered Client login (as you wish) and note it in your NotePad as Client ID
-* `Client secret`: enter the `password` used in the config of EXT-SmartHome (or report on it)
+* `Client ID`: Enter your prefered Client login (as you wish) and report it in `EXT-SmartHome` config into `CLIENT_ID` field.
+* `Client secret`: enter the `password` used in the config of EXT-SmartHome (or report on it).
 
-**Don't Forget to change password field of the EXT-SmartHome config and make it in accord !**
-**For security: don't use admin as password**
+**Don't Forget to change `password` field of the `EXT-SmartHome` config and make it in accord !**
+**For security: don't use `admin` as `password` and `CLIENT_ID`**
 
 ![8_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/8_CreateProject.png)
 
@@ -190,3 +190,5 @@ check this:
 ![10_CreateProject.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/10_CreateProject.png)
 
 And Save it !
+
+### Enable HomeGraph API

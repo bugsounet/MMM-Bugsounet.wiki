@@ -191,4 +191,31 @@ check this:
 
 And Save it !
 
-### Enable HomeGraph API
+## Enable HomeGraph API
+
+Enable HomeGraph API for your project in the [Cloud Platform Console](https://console.cloud.google.com/)
+
+![1_cloud](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/1_Cloud.png)
+
+**Select `mmm-bugsounet` project**
+
+Let's configure `HomeGraph` for live update in Google Home App
+
+### Follow this step
+
+#### In the left menu select `APIs & Services` and `Library`
+
+![2_cloud](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/2_Cloud.png)
+
+#### HomeGraph API Library search
+
+![3_cloud](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/3_Cloud.png)
+![4_cloud](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/4_Cloud.png)
+
+#### Enable HomeGraph API
+
+![5_cloud](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/5_Cloud.png)
+
+#### Wait for activation
+
+![6_cloud](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/6_Cloud.png)

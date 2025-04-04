@@ -26,7 +26,7 @@ This module include:
 
 **Warn, you can't fork this module. (module self protected)**
 
-## Coming soon (Under-[re]Coding)
+# Coming soon (Under-[re]Coding)
 
 | Module | Language | Description |
 | ------- | --- | --- |
@@ -43,7 +43,7 @@ This module include:
 | EXT-YouTube | ALL | Display Youtube video |
 | EXT-YouTubeCast | ALL | Cast YouTube on your mirror |
 
-## Donation
+# Donation
 
 If you love this module, buy me a coffee :)
 

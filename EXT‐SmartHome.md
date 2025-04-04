@@ -381,7 +381,7 @@ Let's finish to configure `EXT-SmartHome` in config.js file of MagicMirror² con
 
 ```js
 {
-  module: "MMM-GoogleAssistant/EXTs/EXT-SmartHome",
+  module: "MMM-Bugsounet/EXTs/EXT-SmartHome",
   config: {
     username: "myprefered_username_for_Google",
     password: "My Password defined in Google Action",
@@ -394,7 +394,7 @@ Let's finish to configure `EXT-SmartHome` in config.js file of MagicMirror² con
 
 So ... start MagicMirror and wait all is initialized !
 
-At this moment, Don't worry about `MMM-Bugsounet Alert` Error
+At this moment, Don't worry about `MMM-Bugsounet Alert` ([RequestSync] Error: 404)
 
 ## Verify link of `EXT-Website` and `SmartHome`
 
@@ -410,7 +410,7 @@ https://demo.bugsounet.fr
 
 You must have `MMM-Bugsounet` login page
 
-## Try to open `EXT-SmartHome` test page with your domain name
+### Try to open `EXT-SmartHome` test page with your domain name
 
 https://demo.bugsounet.fr/smarthome
 
@@ -418,7 +418,7 @@ https://demo.bugsounet.fr/smarthome
 
 You must discover `EXT-SmartHome` test page
 
-**Yeah, You have now access to `EXT-Website` everywhere in the world !**
+**Yeah, You have now access to `MMM-Bugsounet` everywhere in the world !**
 
 ## Make a link with Google Home app
 

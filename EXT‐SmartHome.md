@@ -287,4 +287,88 @@ click on `Continue` and click `Done`
 
 Rename the downloaded file to `smarthome.json` and past it to `~/MagicMirror/modules/MMM-Bugsounet/EXTs/EXT-SmartHome` folder
 
+## Let's configure the webserver for https using
+
+**Require Warning:**
+* You have already configured and authorized your router in order to communicate from the internet on ports `80` and `443`
+* MagicMirror² is **NOT** launched
+
+For this sample I use `demo.bugsounet.fr` as sub-domaine name !
+
+Try this prepared command:
+
+```sh
+cd ~/MagicMirror/modules/MMM-Bugsounet
+npm run setup:EXT-Smarthome:Smarthome
+```
+
+### `What is your domain name?`
+
+enter your domaine name
+
+sample: `demo.bugsounet.fr` and Smarthome will do everything for you
+
+```shell
+What is your domain name?
+domain:  demo.bugsounet.fr
+OK
+ 
+Writing your domain name: demo.bugsounet.fr
+OK
+ 
+Your nginx server configuration will be:
+server {
+  listen 80;
+
+  server_name demo.bugsounet.fr;
+
+  location / {
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Forwarded-Proto $scheme;
+      proxy_set_header Host $http_host;
+      proxy_set_header X-NginX-Proxy true;
+
+      proxy_pass http://127.0.0.1:8081;
+      proxy_redirect off;
+
+      # Socket.IO Support
+      proxy_http_version 1.1;
+      proxy_set_header Upgrade $http_upgrade;
+      proxy_set_header Connection "upgrade";
+  }
+}
+ 
+Writing Bugsounet configuration file...
+OK, writed in /etc/nginx/sites-available/Bugsounet
+ 
+Delete default Symlink...
+OK (Not found)
+ 
+Create Bugsounet Symlink in /etc/nginx/sites-enabled/Bugsounet ...
+OK (Already created) in /etc/nginx/sites-enabled/Bugsounet
+ 
+Restart nginx with new configuration...
+OK
+ 
+Before you continue: Don't forget to forward ports 80 and 443 to your Pi's IP address!
+```
+### Router is ready ?
+
+You have forward ports 80 and 443 to your Pi's IP address
+
+Let's start https certificate
+
+```
+Router is ready ? [Y/n] 
+Your choice: y
+```
+By respond `Y`: you have prepared your router and installation will continue and install `https` certificate
+
+**Notes:**
+* Maybe It can ask you for information to fill in (registration to cerbot)
+* If failed prepared program will inform you, in RED with the reason above !
+
+## Make a link with Google Home app
+
 **Under Writing**

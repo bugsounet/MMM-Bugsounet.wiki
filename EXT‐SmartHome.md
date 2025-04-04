@@ -27,10 +27,10 @@ So I tried to simplify as much as possible (as usual) the installation<br>
 
 ## Google Home `MMM-Bugsounet` icon
 
-![MMM-Bugsounet]()
+![MMM-Bugsounet](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/MMM-BugsounetDevice.jpg)
 
 ## On the App
-![app1]()
+![app1](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/1_app.jpg)
 
 ![app2]()
 

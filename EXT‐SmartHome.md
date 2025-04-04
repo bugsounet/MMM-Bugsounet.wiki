@@ -452,10 +452,13 @@ Some screenshot are in `French` language (I can't change in other language sorry
 
 ![smarthomelogin.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/SmartHomeLogin.png)
 
+### Device is now added
+
+![deviceAdded.jpg](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/deviceAdded.jpg)
+
+
 ### Discover your `Magic Mirror` remote App !
 
-![mirror.png]()
-
-
+![mirror.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/MMM-BugsounetDevice.jpg)
 
 **Under Writing**

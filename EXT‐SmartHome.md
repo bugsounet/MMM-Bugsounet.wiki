@@ -221,6 +221,42 @@ Let's configure `HomeGraph` for live update in Google Home App
 
 ![6_cloud](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/6_Cloud.png)
 
-## create credentials
+## Create credentials
+
+Select `API & Services` -> `Credentials`
+
+![1_Credentials.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/1_Credentials.png)
+
+`Create Credentials`
+
+![credentials2.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/2_Credentials.png)
+
+Select `Service Account`
+
+![serviceaccount.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/3_Credentials.png)
+
+### Step 1:
+
+![serviceaccount1.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/4_Credentials.png)
+
+Service account name: `EXT-SmartHome`
+Service account ID : it's auto complete... don't touch it !
+Service account description: `EXT-SmartHome` 
+
+And... `Create and continue`
+
+### Step 2:
+
+![serviceaccount2.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/5_Credentials.png)
+
+`Select a role` and search `token`
+
+**Note: translate `token` into your language, for example `jeton` in french**
+
+and select `Service Account Token Creator`
+
+![serviceaccount3.png](https://github.com/bugsounet/MMM-Bugsounet/blob/dev/.github/screenshot/EXT-SmartHome/6_Credentials.png)
+
+click on `Continue` and click `Done`
 
 **Under Writing**

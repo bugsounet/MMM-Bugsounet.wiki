@@ -1,6 +1,7 @@
 ---
 
-**Under Writing**
+* Not complete -> Under Writing
+* Some screenshot are missing: will be generated when wiki done :)
 
 ---
 

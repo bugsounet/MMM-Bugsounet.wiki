@@ -369,6 +369,57 @@ By respond `Y`: you have prepared your router and installation will continue and
 * Maybe It can ask you for information to fill in (registration to cerbot)
 * If failed prepared program will inform you, in RED with the reason above !
 
+## `MMM-Bugsounet` and `EXT-Smarthome` website testing
+
+# It's now time to define an `username` for `EXT-SmartHome`
+
+This `username` will be used to associate username with google token.
+You can set whatever you want as username.
+BUT Once defined you can't change it (otherwise you can no longer identify yourself to the Google service).
+
+Let's finish to configure `EXT-SmartHome` in config.js file of MagicMirror² configuration.
+
+```js
+{
+  module: "MMM-GoogleAssistant/EXTs/EXT-SmartHome",
+  config: {
+    username: "myprefered_username_for_Google",
+    password: "My Password defined in Google Action",
+    CLIENT_ID: "My Client ID defined in Google Action"
+  }
+},
+```
+
+# It's time to Start `MagicMirror²`
+
+So ... start MagicMirror and wait all is initialized !
+
+At this moment, Don't worry about `MMM-Bugsounet Alert` Error
+
+## Verify link of `EXT-Website` and `SmartHome`
+
+For this sample, I have used `demo.bugsounet.fr` as sample domain name
+
+> Naturally change `demo.bugsounet.fr` by your own !
+
+### Try to open `MMM-Bugsounet` with your domain name
+
+https://demo.bugsounet.fr
+
+![login.png]()
+
+You must have `MMM-Bugsounet` login page
+
+## Try to open `EXT-SmartHome` test page with your domain name
+
+https://demo.bugsounet.fr/smarthome
+
+![smarthome.png]()
+
+You must discover `EXT-SmartHome` test page
+
+**Yeah, You have now access to `EXT-Website` everywhere in the world !**
+
 ## Make a link with Google Home app
 
 **Under Writing**

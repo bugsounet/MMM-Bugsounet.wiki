@@ -27,8 +27,6 @@ This module include:
 | [EXT-VLCServer](EXT%E2%80%90VLCServer) | ALL | Play wanted media with VLC. | Yes |
 | [EXT-Volume](EXT%E2%80%90Volume) | ALL | Sound volume level controler. | Yes |
 
-**Warn, you can't fork this module. (module self protected)**
-
 # Coming soon (Under-[re]Coding)
 
 | Module | Language | Description |
@@ -42,6 +40,10 @@ This module include:
 | EXT-StreamDeck | ALL | Control MagicMirror from `elgato` stream deck|
 | EXT-YouTube | ALL | Display Youtube video |
 | EXT-YouTubeCast | ALL | Cast YouTube on your mirror |
+
+# Fork and sources protection
+
+This module is protected and works ONLY with original repository, don't fork it !
 
 # Donation
 

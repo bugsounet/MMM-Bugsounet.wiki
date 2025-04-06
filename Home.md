@@ -8,6 +8,7 @@ This module include:
 | ------- | --- | --- | --- |
 | EXT-Assistant | ALL | This module will transform your mirror to an embedded MagicMirror with Google Assistant SDK | Only in dev |
 | [EXT-Background](EXT%E2%80%90Background) | ALL | Change the default Google Assistant fullscreen background mode to your own or with animated gifs for each status of the assistant | Only in dev |
+| [EXT-Browser](EXT%E2%80%90Browser) | ALL | `EXT-Assistant` plugin for displaying any internet web page like a real browser | Only in dev |
 | [EXT-Detector](EXT%E2%80%90Detector) | ALL | Multi-keyword listener for EXT-Assistant | Only in dev |
 | [EXT-Freebox](EXT%E2%80%90Freebox) | FR Only | Permet d'afficher divers informations de votre [Freebox](https://www.free.fr/freebox/) en temps réél. | Yes |
 | [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV) | FR Only | Permet d'afficher les chaînes de TV de la [Freebox](https://www.free.fr/freebox/). | Yes |
@@ -32,7 +33,6 @@ This module include:
 
 | Module | Language | Description |
 | ------- | --- | --- |
-| EXT-Browser | ALL | Display browser |
 | EXT-GooglePhotos | ALL | Diwplay Photos from Google Photos API |
 | EXT-KeyBoard | ALL | Control MagicMirror² from keyboard |
 | EXT-MusicPlayer | ALL | Play music from USB stick or from local folder |

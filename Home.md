@@ -13,6 +13,7 @@ This module include:
 | [EXT-Freebox](EXT%E2%80%90Freebox) | FR Only | Permet d'afficher divers informations de votre [Freebox](https://www.free.fr/freebox/) en temps réél. | Yes |
 | [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV) | FR Only | Permet d'afficher les chaînes de TV de la [Freebox](https://www.free.fr/freebox/). | Yes |
 | [EXT-Glassy](EXT%E2%80%90Glassy) | ALL | Allows to add a glass effect to MagicMirror² modules. | Yes |
+| [EXT-KeyBoard](EXT%E2%80%90KeyBoard) | ALL | Allows to control your `MirrorMirror²` with a keyboard | Only in dev |
 | [EXT-Librespot](EXT%E2%80%90Librespot) | ALL | Allows to play Spotify music with Librespot. | Yes |
 | [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance) | FR Only | Affiche des informations de prévisions actuelles, horaires et quotidiennes à l'aide des données de l'API MétéoFrance. | Yes |
 | [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat) | ALL | Display your Netatmo Thermostat informations. | Yes |
@@ -35,7 +36,6 @@ This module include:
 | Module | Language | Description |
 | ------- | --- | --- |
 | EXT-GooglePhotos | ALL | Diwplay Photos from Google Photos API |
-| EXT-KeyBoard | ALL | Control MagicMirror² from keyboard |
 | EXT-MusicPlayer | ALL | Play music from USB stick or from local folder |
 | EXT-Photos | ALL | Display Assistant Photos |
 | EXT-StreamDeck | ALL | Control MagicMirror from `elgato` stream deck|

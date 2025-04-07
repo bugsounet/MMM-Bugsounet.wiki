@@ -28,6 +28,7 @@ This module include:
 | [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. | Yes |
 | [EXT-VLCServer](EXT%E2%80%90VLCServer) | ALL | Play wanted media with VLC. | Yes |
 | [EXT-Volume](EXT%E2%80%90Volume) | ALL | Sound volume level controler. | Yes |
+| [EXT-YouTubeCast](EXT%E2%80%90YouTubeCast) | ALL | Allow to cast a YouTube video on `MagicMirror²` | Only in dev |
 
 # Coming soon (Under-[re]Coding)
 
@@ -39,7 +40,6 @@ This module include:
 | EXT-Photos | ALL | Display Assistant Photos |
 | EXT-StreamDeck | ALL | Control MagicMirror from `elgato` stream deck|
 | EXT-YouTube | ALL | Display Youtube video |
-| EXT-YouTubeCast | ALL | Cast YouTube on your mirror |
 
 # Fork and sources protection
 

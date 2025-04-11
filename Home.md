@@ -13,7 +13,7 @@ This module include:
 | [EXT-Freebox](EXT%E2%80%90Freebox) | FR Only | Permet d'afficher divers informations de votre [Freebox](https://www.free.fr/freebox/) en temps réél. | Yes |
 | [EXT-FreeboxTV](EXT%E2%80%90FreeboxTV) | FR Only | Permet d'afficher les chaînes de TV de la [Freebox](https://www.free.fr/freebox/). | Yes |
 | [EXT-Glassy](EXT%E2%80%90Glassy) | ALL | Allows to add a glass effect to MagicMirror² modules. | Yes |
-| EXT-GooglePhotos | ALL | Display Photos from Google Photos API | No |
+| EXT-GooglePhotos | ALL | Display Photos from Google Photos API | Yes |
 | [EXT-KeyBoard](EXT%E2%80%90KeyBoard) | ALL | Allows to control your `MirrorMirror²` with a keyboard | Yes |
 | [EXT-Librespot](EXT%E2%80%90Librespot) | ALL | Allows to play Spotify music with Librespot. | Yes |
 | [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance) | FR Only | Affiche des informations de prévisions actuelles, horaires et quotidiennes à l'aide des données de l'API MétéoFrance. | Yes |
@@ -27,7 +27,7 @@ This module include:
 | [EXT-Screen](EXT%E2%80%90Screen) | ALL | After a configured time without any user interaction the display will turn off and hide all modules for economy mode. | Yes |
 | [EXT-SmartHome](EXT%E2%80%90SmartHome) | ALL | Control `MMM-Bugsounet` from your smartphone with Google Home app. | Yes |
 | [EXT-Spotify](EXT%E2%80%90Spotify) | ALL | Show current Spotify playback of any devices. | Yes |
-| [EXT-StreamDeck](EXT%E2%80%90StreamDeck) | ALL | Control MagicMirror² from `elgato©` stream Deck | Only on dev |
+| [EXT-StreamDeck](EXT%E2%80%90StreamDeck) | ALL | Control MagicMirror² from `elgato©` stream Deck | Only in dev |
 | [EXT-TelegramBot](EXT%E2%80%90TelegramBot) | ALL | Control Bugsounet's modules from Telegram | Yes |
 | [EXT-Touch](EXT%E2%80%90Touch) | ALL | Activate EXT-Assistant with a Touch Screen by Touching the Google Icon | Yes |
 | [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. | Yes |

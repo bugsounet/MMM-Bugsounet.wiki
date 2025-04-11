@@ -27,7 +27,7 @@ This module include:
 | [EXT-Screen](EXT%E2%80%90Screen) | ALL | After a configured time without any user interaction the display will turn off and hide all modules for economy mode. | Yes |
 | [EXT-SmartHome](EXT%E2%80%90SmartHome) | ALL | Control `MMM-Bugsounet` from your smartphone with Google Home app. | Yes |
 | [EXT-Spotify](EXT%E2%80%90Spotify) | ALL | Show current Spotify playback of any devices. | Yes |
-| EXT-StreamDeck | ALL | Control MagicMirror from `elgato` stream deck | No |
+| [EXT-StreamDeck](EXT%E2%80%90StreamDeck) | ALL | Control MagicMirror² from `elgato©` stream Deck | Only on dev |
 | [EXT-TelegramBot](EXT%E2%80%90TelegramBot) | ALL | Control Bugsounet's modules from Telegram | Yes |
 | [EXT-Touch](EXT%E2%80%90Touch) | ALL | Activate EXT-Assistant with a Touch Screen by Touching the Google Icon | Yes |
 | [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. | Yes |

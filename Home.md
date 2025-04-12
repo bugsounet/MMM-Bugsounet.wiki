@@ -17,7 +17,7 @@ This module include:
 | [EXT-KeyBoard](EXT%E2%80%90KeyBoard) | ALL | Allows to control your `MirrorMirror²` with a keyboard | Yes |
 | [EXT-Librespot](EXT%E2%80%90Librespot) | ALL | Allows to play Spotify music with Librespot. | Yes |
 | [EXT-MeteoFrance](EXT%E2%80%90MeteoFrance) | FR Only | Affiche des informations de prévisions actuelles, horaires et quotidiennes à l'aide des données de l'API MétéoFrance. | Yes |
-| [EXT-MusicPlayer](EXT%E2%80%90MusicPlayer) | ALL | Play music from USB stick or from local folder | Only in dev |
+| [EXT-MusicPlayer](EXT%E2%80%90MusicPlayer) | ALL | Play music from USB stick or from local folder | Yes |
 | [EXT-NetatmoThermostat](EXT%E2%80%90NetatmoThermostat) | ALL | Display your Netatmo Thermostat informations. | Yes |
 | [EXT-Pages](EXT%E2%80%90Pages) | ALL | Allows to have animated pages. | Yes |
 | [EXT-Photos](EXT%E2%80%90Photos) | ALL | Display any photos urls in full-screen discover by EXT-Assistant | Yes |

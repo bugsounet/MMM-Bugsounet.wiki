@@ -31,6 +31,7 @@ This module include:
 | [EXT-Touch](EXT%E2%80%90Touch) | ALL | Activate EXT-Assistant with a Touch Screen by Touching the Google Icon | Yes |
 | [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. | Yes |
 | [EXT-VLCServer](EXT%E2%80%90VLCServer) | ALL | Play wanted media with VLC. | Yes |
+| EXT-Website | ALL | Control `MMM-Bugsounet` from Web | Only in dev |
 | [EXT-Volume](EXT%E2%80%90Volume) | ALL | Sound volume level controler. | Yes |
 | EXT-YouTube | ALL | Display YouTube video | Only in dev |
 | [EXT-YouTubeCast](EXT%E2%80%90YouTubeCast) | ALL | Allow to cast a YouTube video on `MagicMirror²` | Yes |

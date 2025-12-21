@@ -21,7 +21,6 @@ This module include:
 | [EXT-SmartHome](EXT%E2%80%90SmartHome) | ALL | Control `MMM-Bugsounet` from your smartphone with Google Home app. | Yes |
 | [EXT-Spotify](EXT%E2%80%90Spotify) | ALL | Show current Spotify playback of any devices. | Yes |
 | [EXT-TelegramBot](EXT%E2%80%90TelegramBot) | ALL | Control Bugsounet's modules from Telegram | Yes |
-| [EXT-Touch](EXT%E2%80%90Touch) | ALL | Activate EXT-Assistant with a Touch Screen by Touching the Google Icon | Yes |
 | [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. | Yes |
 | [EXT-VLCServer](EXT%E2%80%90VLCServer) | ALL | Play wanted media with VLC. | Yes |
 | EXT-Website | ALL | Control `MMM-Bugsounet` from Web | Only in dev |

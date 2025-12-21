@@ -19,7 +19,7 @@ This module include:
 | [EXT-Saint](EXT%E2%80%90Saint) | FR Only | Affiche le Saint du Jour. | Yes |
 | [EXT-Screen](EXT%E2%80%90Screen) | ALL | After a configured time without any user interaction the display will turn off and hide all modules for economy mode. | Yes |
 | [EXT-SmartHome](EXT%E2%80%90SmartHome) | ALL | Control `MMM-Bugsounet` from your smartphone with Google Home app. | Yes |
-| [EXT-Spotify](EXT%E2%80%90Spotify) | ALL | Show current Spotify playback of any devices. | Yes |
+| [EXT-Spotify](EXT%E2%80%90Spotify) | ALL | Show current Spotify playback of your MagicMirror² device. | Yes |
 | [EXT-TelegramBot](EXT%E2%80%90TelegramBot) | ALL | Control Bugsounet's modules from Telegram | Yes |
 | [EXT-Updates](EXT%E2%80%90Updates) | ALL | `MMM-Bugsounet` and plugins updates manager. | Yes |
 | [EXT-VLCServer](EXT%E2%80%90VLCServer) | ALL | Play wanted media with VLC. | Yes |

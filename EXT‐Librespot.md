@@ -20,8 +20,7 @@ To use this module insert this in the config.js file.
   config: {
     debug: false,
     deviceName: "MagicMirror",
-    minVolume: 40,
-    maxVolume: 100
+    volume: 100
   }
 },
 ```
@@ -30,8 +29,7 @@ To use this module insert this in the config.js file.
 |---|---|---|---
 |debug | Enable debug mode or not | BOOLEAN | false
 |deviceName | Define your spotify device name | STRING | MagicMirror
-|minVolume | Min volume on Assistant activate | NUMBER | 40
-|maxVolume | Max volume when spotify playing | NUMBER | 100
+|volume | Define sound level on start (%) | NUMBER | 100
 
 # Librespot player install
 
@@ -50,7 +48,7 @@ Open your spotify player (on your phone/computer/...)
 
 Select `MagicMirror` (speaker) for music playing destination
 
-MMM-Bugsounet will playing it and displaying any informations from `EXT-Librespot`
+MMM-Bugsounet will playing it.
 
 # Logs of `Librespot` player
 
